@@ -1,0 +1,43 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/login/login",
+    "pages/admin/admin",
+    "pages/cart/cart",
+    "pages/about/about",
+    "pages/new/new",
+    "pages/checkout/checkout",
+    "pages/address/address",
+    "pages/address-edit/address-edit"
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#d4c5b1",
+    "navigationBarTitleText": "商品展示",
+    "navigationBarTextStyle": "black"
+  },
+  "tabBar": {
+    "custom": true,
+    "color": "#999999",
+    "selectedColor": "#ff6b6b",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "商品",
+        "iconPath": "images/56f2d216db17423dbc3d7efed58da569.png",
+        "selectedIconPath": "images/56f2d216db17423dbc3d7efed58da569.png"
+      },
+      {
+        "pagePath": "pages/cart/cart",
+        "text": "購物車",
+        "iconPath": "images/56f2d216db17423dbc3d7efed58da569.png",
+        "selectedIconPath": "images/56f2d216db17423dbc3d7efed58da569.png"
+      }
+    ]
+  },
+  "requiredPrivateInfos": [
+    "getLocation"
+  ]
+}
